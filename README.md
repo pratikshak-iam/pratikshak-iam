@@ -2,8 +2,7 @@
 
 **Identity & Access Management · Identity Security**
 
-Six years in identity taught me that the hardest accounts to secure are often the ones no human logs into. I work on how organizations authenticate and govern employee, customer, and service identities.
-
+IAM professional with 6 years in Okta, Entra ID and CIAM, now focused on securing non-human identities.
 ---
 
 ### 🔐 Areas of Focus
